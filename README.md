@@ -6,6 +6,9 @@ This project analyzes Zippto, a 10-minute grocery delivery platform, to evaluate
 
 The analysis uses Python, Pandas, SQL, DuckDB, and Power BI to generate business insights and provide data-driven recommendations.
 
+## Power BI Dashboard
+
+[View Interactive Dashboard](https://app.powerbi.com/groups/me/reports/2a5d6d46-5aa7-4444-b54b-198c7966b559/8a5738a43b16b18cb450?experience=power-bi&bookmarkGuid=fcf19c4300550607a3ac)
 ## Business Objectives
 
 - Evaluate the profitability of midnight-to-4 AM deliveries.
